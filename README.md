@@ -13,8 +13,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=9CFF57&center=true&vCenter=true&width=620&lines=Python+Backend+Developer;Self-taught+%7C+17+y.o.+%7C+Russia;Learning+%26+building" alt="Python Backend Developer">
 </p>
 
----
-
 ## About me
 
 | | |
@@ -67,7 +65,7 @@ Short description.
 ## Contacts
 
 - **Telegram:** [@K0st67](https://t.me/K0st67)
-- **GitHub:** [@kost025](https://github.com/kost025)
+- **GitHub:** [@kost092](https://github.com/kost092)
 
 ---
 
