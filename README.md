@@ -25,13 +25,6 @@
 | **Experience** | Self-taught, no commercial experience yet |
 | **Now** | Learning and building first projects |
 
-Hi! I'm **K0st67**, a 17-year-old self-taught developer from Russia. I'm focusing on **Python backend development**. I don't have commercial experience yet, but I'm curious about how things work under the hood and eager to build projects that actually work.
-
-- 🔭 **Now:** learning FastAPI, PostgreSQL, Docker
-- 🧩 **Building:** my first portfolio projects
-- 🎯 **Goal:** grow as a backend developer and build a strong portfolio
-- 🎬 **Outside code:** anime, especially Evangelion
-
 ---
 
 ## Tech stack
@@ -74,7 +67,7 @@ Short description.
 ## Contacts
 
 - **Telegram:** [@K0st67](https://t.me/K0st67)
-- **GitHub:** [@kost092](https://github.com/kost092)
+- **GitHub:** [@kost025](https://github.com/kost025)
 
 ---
 
